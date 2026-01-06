@@ -1,0 +1,87 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: #000000;
+  color: white;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 5px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+
+
+.cell:hover {
+  background: #640fc4;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: #2c2c2c;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: white;
+}
+
+/* لون X */
+.cell.x {
+  color: #ff4d4d; /* 🔴 أحمر */
+}
+
+/* لون O */
+.cell.o {
+  color: #4da6ff; /* 🔵 أزرق */
+}
+
+.cell.win {
+  background: #28a745 !important; /* أخضر */
+  color: white;
+  position: relative;
+}
+
+
+
+.cell.win {
+  background: #28a745 !important; /* أخضر للمربعات الرابحة */
+  color: white;
+  position: relative;
+}
+
+.cell.win::after {
+  content: "";
+  position: absolute;
+  width: 120%;
+  height: 5px;
+  background: red; /* الخط */
+  top: 50%;
+  left: -10%;
+}
+
+button{
+    color: #ff4d4d;
+}
+
+
+h4{
+    color: #7b0fc4;
+}
+
+h1{
+   color: #7b0fc4; 
+}
+
+
